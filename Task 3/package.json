@@ -1,0 +1,19 @@
+{
+  "name": "task-2",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "Education"
+  ],
+  "license": "ISC",
+  "author": "Horizon",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "tsx index.ts"
+  },
+  "dependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

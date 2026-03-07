@@ -51,7 +51,7 @@ const inputData: InputData = {
 
 //результат
 let result = convertDistance(inputData);
-//console.log(`${inputData.distance.value} ${inputData.distance.unit} = ${result.value} ${result.unit}`);
+console.log(`${inputData.distance.value} ${inputData.distance.unit} = ${result.value} ${result.unit}`);
 
 //Task 2 
 type DataItem = Record<string, any>;
